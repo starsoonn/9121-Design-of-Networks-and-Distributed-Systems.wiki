@@ -17,6 +17,7 @@
 
 ## CSMA/CD
 ### CSMA/CD只用于有线以太网，不能用于wireless LAN
+因为wireless LAN收到的信号会被本地发送的信号引导，就没办法判断检测冲突
 ### binary(exponential) backoff
 第m次冲突后，退避k*512 bit时间，k at {0,1,2,...2^m-1}
 ### CSMA/CD 效率公式
