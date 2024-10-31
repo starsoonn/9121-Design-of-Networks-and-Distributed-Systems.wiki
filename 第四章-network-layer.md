@@ -12,6 +12,9 @@ solution 1：在NAT设置一个规则，来自主机1的信息永远发送到该
 
 solution 2：relaying，使用Skype
 
+## 子网地址划分
+开头必须全0，这是net地址，结束必须全1，这是广播地址
+
 # 经典例题
 ![image](https://github.com/user-attachments/assets/21bbe99d-3b62-404c-b9ca-b2f2046b1b2a)
 
