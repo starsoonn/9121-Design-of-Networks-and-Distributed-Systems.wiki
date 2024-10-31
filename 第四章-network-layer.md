@@ -16,6 +16,7 @@ solution 2：relaying，使用Skype
 ![image](https://github.com/user-attachments/assets/21bbe99d-3b62-404c-b9ca-b2f2046b1b2a)
 
 注意关键点：
+
 1.第一题是hub，hub的工作方式是广播，所以在计算最大节点时候用的是2N
 
 2.第二题换成了switch，那么对每一侧，只用承担本身node数量和来自对面的流量，所以是N+1/2N
