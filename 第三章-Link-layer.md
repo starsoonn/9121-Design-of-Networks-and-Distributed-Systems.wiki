@@ -22,3 +22,5 @@
 第m次冲突后，退避k*512 bit时间，k at {0,1,2,...2^m-1}
 ### CSMA/CD 效率公式
 efficiency = 1/ 1+(5 t prop /t trans)
+## MAC 地址
+## Hubs and Switches
