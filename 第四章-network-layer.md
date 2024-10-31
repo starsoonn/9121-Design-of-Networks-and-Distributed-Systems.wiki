@@ -14,7 +14,7 @@ solution 2：relaying，使用Skype
 
 # 经典例题
 ![image](https://github.com/user-attachments/assets/21bbe99d-3b62-404c-b9ca-b2f2046b1b2a)
-zhuyi
+
 注意关键点：
 1.第一题是hub，hub的工作方式是广播，所以在计算最大节点时候用的是2N
 
